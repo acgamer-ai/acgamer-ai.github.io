@@ -1,6 +1,6 @@
 ---
 title: "Google 發表資安模型 Gemini Titanium，Chrome 團隊用它找到 140 個未知漏洞"
-date: 2026-12-17
+date: 2026-12-17 23:00:00 +0800
 visual: "Gemini Titanium"
 grad: "linear-gradient(135deg,#0f3d5c,#1b7f9e)"
 summary: "專門找軟體弱點並開發修補方式，也能模擬攻擊測試防禦是否有效。Google 表示 Chrome 團隊已用它發現 140 個先前未知的漏洞；目前只開放給通過審核的合作夥伴，漏洞走負責任揭露流程。"

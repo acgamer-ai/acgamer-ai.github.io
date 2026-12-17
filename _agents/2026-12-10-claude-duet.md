@@ -1,6 +1,6 @@
 ---
 title: "Claude Duet 正式開放：取消候補名單，153 國訂閱用戶直接可用"
-date: 2026-12-10
+date: 2026-12-10 19:00:00 +0800
 visual: "Claude Duet"
 grad: "linear-gradient(135deg,#4a2c14,#b06a2c)"
 summary: "Anthropic 結束會主動行動的 AI 代理 Claude Duet 的研究預覽，Pro、Max、Ultra、Team 方案不用排隊即可使用；新增 Tasks 分頁看作業清單，也能觀看它操作瀏覽器並中途接手。"
