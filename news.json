@@ -1,0 +1,112 @@
+[
+ {
+  "date": "2026-12-17",
+  "cat": "模型",
+  "visual": "Gemini Titanium",
+  "grad": "linear-gradient(135deg,#0f3d5c,#1b7f9e)",
+  "title": "Google 發表資安模型 Gemini Titanium，Chrome 團隊用它找到 140 個未知漏洞",
+  "summary": "專門找軟體弱點並開發修補方式，也能模擬攻擊測試防禦是否有效。Google 表示 Chrome 團隊已用它發現 140 個先前未知的漏洞；目前只開放給通過審核的合作夥伴，漏洞走負責任揭露流程。",
+  "why": "AI 從「幫忙寫程式」進到「幫忙找漏洞」，資安團隊的工作方式會被改寫。",
+  "source": "The Neuron",
+  "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"
+ },
+ {
+  "date": "2026-12-17",
+  "cat": "影像影片",
+  "visual": "Muse Video 2",
+  "grad": "linear-gradient(135deg,#5c1a6e,#c2185b)",
+  "title": "Meta Muse Video 2：30 秒含同步聲音影片，還能多場景自動組裝",
+  "summary": "Meta 更新影像與影片生成：Muse Video 2 可生成最長 30 秒、帶同步音訊的片段，再把多個場景組裝成長故事；Muse Image 2 同步強化生成與編輯。將陸續進入 Meta 各應用，開發者可透過 Meta Model API 使用。",
+  "why": "影片生成從「單段片段」走向「多場景成片」，做短劇和遊戲宣傳片的門檻再降一截。",
+  "source": "The Neuron",
+  "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"
+ },
+ {
+  "date": "2026-12-15",
+  "cat": "影像影片",
+  "visual": "Lyria 4",
+  "grad": "linear-gradient(135deg,#7a3b06,#d98a1f)",
+  "title": "Google 音樂模型 Lyria 4：整首歌只改一段副歌或一軌樂器",
+  "summary": "最長可寫 5 分鐘的歌，生成前先排主歌、副歌的時間軸，之後能單獨重寫一段歌詞或換一軌樂器，其餘部分不動。API 每首 0.10 美元。",
+  "why": "音樂生成從「抽卡」變成「可編輯」，廣告歌、遊戲 BGM 都用得上。",
+  "source": "AI Releases Tracker",
+  "url": "https://ai.vi.ki/releases"
+ },
+ {
+  "date": "2026-12-11",
+  "cat": "模型",
+  "visual": "GPT-6.3 Astra",
+  "grad": "linear-gradient(135deg,#10241c,#1e7a55)",
+  "title": "OpenAI 推出 GPT-6.3 Astra：直接理解聲音與影片，價格不變、額度變 3 倍",
+  "summary": "OpenAI 最高階模型更新，能直接讀取聲音與影片；API 價格與上一代相同，ChatGPT 使用額度提高為 3 倍。同日語音對話改以 GPT-Live 為標準。",
+  "why": "旗艦模型不漲價還加額度，代表競爭重點從「誰最強」轉向「誰最划算」。",
+  "source": "CoAI 新聞",
+  "url": "https://ai.codigital.co.jp/zh-tw/news/"
+ },
+ {
+  "date": "2026-12-10",
+  "cat": "代理",
+  "visual": "Claude Duet",
+  "grad": "linear-gradient(135deg,#4a2c14,#b06a2c)",
+  "title": "Claude Duet 正式開放：取消候補名單，153 國訂閱用戶直接可用",
+  "summary": "Anthropic 結束會主動行動的 AI 代理 Claude Duet 的研究預覽，Pro、Max、Ultra、Team 方案不用排隊即可使用；新增 Tasks 分頁看作業清單，也能觀看它操作瀏覽器並中途接手。",
+  "why": "AI 代理從「展示品」變成訂閱就有的日常功能，2026 年底的主戰場確定是代理。",
+  "source": "CoAI 新聞",
+  "url": "https://ai.codigital.co.jp/zh-tw/news/"
+ },
+ {
+  "date": "2026-12-10",
+  "cat": "代理",
+  "visual": "Gemini agent",
+  "grad": "linear-gradient(135deg,#173a7a,#3b82c4)",
+  "title": "Google 把 Gemini agent 放進 Gmail 與文件，小型代理「minis」同步登場",
+  "summary": "工作用 AI 代理整合進 Gmail、文件、試算表等 Workspace 應用，並擴大到 Business 方案；專門負責特定角色或案件的小型代理 minis 以預覽形式推出，團隊版 mini 還配有專用 Workspace 帳號。",
+  "why": "辦公軟體裡的 AI 從「幫你寫」變成「替你跑流程」，而且開始分工。",
+  "source": "CoAI 新聞",
+  "url": "https://ai.codigital.co.jp/zh-tw/news/"
+ },
+ {
+  "date": "2026-12-09",
+  "cat": "影像影片",
+  "visual": "Midjourney V9",
+  "grad": "linear-gradient(135deg,#1c1c28,#5a5a8a)",
+  "title": "Midjourney V9 向所有使用者開放：能畫長篇文字與圖表，新增思考模式",
+  "summary": "新一代圖像模型全面上線：理解長而複雜的提示詞、能繪製段落長度的文字與簡單圖表、困難題目有思考模式，還有 4K 放大器；隨時可切回舊版。",
+  "why": "圖像模型最痛的「字寫不好」被正面處理，海報和資訊圖表可以直接生成了。",
+  "source": "CoAI 新聞",
+  "url": "https://ai.codigital.co.jp/zh-tw/news/"
+ },
+ {
+  "date": "2026-12-09",
+  "cat": "影像影片",
+  "visual": "FLUX 3.1 Video",
+  "grad": "linear-gradient(135deg,#3d0f2e,#8e2a6b)",
+  "title": "FLUX 3.1 Video 正式提供：最多 8 個參考素材，5〜20 秒、最高 4K 含聲音",
+  "summary": "Black Forest Labs 的影片模型可一次吃進合計 8 個圖像、影片、聲音參考素材，生成 5〜20 秒、最高 4K 的含聲音影片；費用每秒 0.10〜0.44 美元，12 月 23 日前半價。",
+  "why": "多參考素材是角色一致性的關鍵，半價期是實測的好時機。",
+  "source": "CoAI 新聞",
+  "url": "https://ai.codigital.co.jp/zh-tw/news/"
+ },
+ {
+  "date": "2026-12-08",
+  "cat": "影像影片",
+  "visual": "Nano Banana 3",
+  "grad": "linear-gradient(135deg,#6e5a06,#c9a227)",
+  "title": "Google Nano Banana 3：圖層分解、透明背景、放大到 8K",
+  "summary": "圖像生成與編輯模型更新：可逐一選取物件編輯、把圖像拆成背景／物件／文字圖層、原生透明背景、放大至 8K。Gemini 應用程式年滿 18 歲免費可用，API 在付費層級提供。",
+  "why": "圖層分解等於把 AI 圖變成可再編輯的素材，做遊戲美術和 Live2D 拆件的人會很有感。",
+  "source": "CoAI 新聞",
+  "url": "https://ai.codigital.co.jp/zh-tw/news/"
+ },
+ {
+  "date": "2026-12-08",
+  "cat": "產品",
+  "visual": "Gemini Transcribe 1",
+  "grad": "linear-gradient(135deg,#0e4a4a,#1f9e8a)",
+  "title": "Gemini Transcribe 1：8 小時錄音一次轉完，價格比前代便宜 37%",
+  "summary": "Google 語音轉文字模型更新，錄音版支援 93 種語言、最長 8 小時，即時版支援 88 種語言；已可在 Gemini API 與 AI Studio 使用，付費價格比前一代便宜 37%。",
+  "why": "長錄音轉錄變便宜，會議、訪談、直播字幕的成本直接下降。",
+  "source": "CoAI 新聞",
+  "url": "https://ai.codigital.co.jp/zh-tw/news/"
+ }
+]
