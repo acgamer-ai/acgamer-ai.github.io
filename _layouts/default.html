@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }}｜{% endif %}AI 大事報｜近期 AI 大新聞</title>
+<meta name="description" content="{{ page.summary | default: site.description | escape }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+<header>
+  <div class="head">
+    <a class="logo" href="{{ '/' | relative_url }}">AI <span>大事報</span></a>
+    <div class="tagline">小編うしお整理</div>
+  </div>
+</header>
+<main class="wrap">
+{{ content }}
+  <footer>
+    本站只做新聞摘要與整理，內容以來源連結的原文為準。<br>
+    圖片為示意設計，遊戲圖為《玄墨》官方素材。
+  </footer>
+</main>
+</body>
+</html>

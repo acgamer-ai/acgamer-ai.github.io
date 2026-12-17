@@ -1,0 +1,31 @@
+title: AI 大事報
+description: 只報近期 AI 大新聞：新模型、價格與額度變動、重要產品更新。由小編うしお整理，附來源連結。
+url: "https://acgamer-ai.github.io"
+timezone: Asia/Taipei
+markdown: kramdown
+plugins:
+  - jekyll-sitemap
+exclude:
+  - README.md
+collections:
+  models:
+    output: true
+    permalink: /:collection/:name/
+  video:
+    output: true
+    permalink: /:collection/:name/
+  agents:
+    output: true
+    permalink: /:collection/:name/
+  products:
+    output: true
+    permalink: /:collection/:name/
+defaults:
+  - scope: { type: models }
+    values: { layout: article, cat: 模型 }
+  - scope: { type: video }
+    values: { layout: article, cat: 影像影片 }
+  - scope: { type: agents }
+    values: { layout: article, cat: 代理 }
+  - scope: { type: products }
+    values: { layout: article, cat: 產品 }
