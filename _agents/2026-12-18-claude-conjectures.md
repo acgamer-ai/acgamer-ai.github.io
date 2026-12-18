@@ -1,6 +1,6 @@
 ---
 title: "Anthropic 公開 Claude 代理找出的數百條生物學「猜想」，砸最高 1 億美元請科學家驗證"
-date: 2026-12-18 11:00:00 +0800
+date: 2026-12-18 08:00:00 +0800
 visual: "Claude Conjectures"
 grad: "linear-gradient(135deg,#4a2c14,#b06a2c)"
 summary: "Anthropic 推出 Claude Conjectures：由大量 Claude 代理掃描公開基因組與蛋白質結構資料、經科學家篩選後公開的數百條生物學候選發現，並提供最高 1 億美元研究補助，邀請學術與非營利團隊用實驗驗證。這些猜想有計算分析支持，但尚未經實驗證實。"

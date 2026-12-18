@@ -1,6 +1,6 @@
 ---
 title: "Mistral 5 Nano 與 Flash 開放權重預覽：小模型單卡可跑，API 價格壓到每百萬 token 0.105 美元起"
-date: 2026-12-18 12:00:00 +0800
+date: 2026-12-18 09:00:00 +0800
 visual: "Mistral 5"
 grad: "linear-gradient(135deg,#7a2a06,#e07b1f)"
 summary: "Mistral 與 NVIDIA 合作推出開放權重的 Mistral 5 Nano（95B 總參數、7B 啟用）與 Flash（422B 總參數、24B 啟用）預覽版。Nano 可在單張 NVIDIA Hopper GPU 上運行；API 預覽價 Nano 每百萬輸入／輸出 token 為 0.105／0.30 美元，Flash 為 0.21／0.60 美元，採修改版 MIT 授權。"

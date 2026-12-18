@@ -1,6 +1,6 @@
 ---
 title: "Google Gemini Live Duplex 1：邊看、邊聽、邊說，不再等你講完才回話"
-date: 2026-12-18 10:00:00 +0800
+date: 2026-12-18 07:00:00 +0800
 visual: "Gemini Live Duplex 1"
 grad: "linear-gradient(135deg,#173a7a,#3b82c4)"
 summary: "Google 12 月 16 日發表 Gemini Live 1 與首款全雙工模型 Gemini Live Duplex 1。Duplex 1 能同時看畫面、聽聲音並說話，會用「嗯哼」等回應表示在聽，也能主動插話糾錯；Live 1 則支援 70 多種語言與 2,000 多種聲音，兩者已可在 Google AI Studio 與 Live Interactions API 使用，快取輸入 token 有 95% 折扣。"
