@@ -20,6 +20,9 @@ collections:
   products:
     output: true
     permalink: /:collection/:name/
+  games:
+    output: true
+    permalink: /:collection/:name/
 defaults:
   - scope: { type: models }
     values: { layout: article, cat: 模型 }
@@ -29,3 +32,5 @@ defaults:
     values: { layout: article, cat: 代理 }
   - scope: { type: products }
     values: { layout: article, cat: 產品 }
+  - scope: { type: games }
+    values: { layout: article, cat: 遊戲 }

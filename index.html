@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-{% assign all = site.models | concat: site.video | concat: site.agents | concat: site.products | sort: "date" | reverse %}
+{% assign all = site.models | concat: site.video | concat: site.agents | concat: site.products | concat: site.games | sort: "date" | reverse %}
 <p class="updated">最後更新：{{ all.first.date | date: "%Y-%m-%d" }}・只報近期大事，每則附來源</p>
 <nav class="chips" id="chips" style="padding:0 0 12px;margin:0">
   <button class="chip on" data-cat="全部">全部</button>
@@ -9,6 +9,7 @@ layout: default
   <button class="chip" data-cat="影像影片">影像影片</button>
   <button class="chip" data-cat="代理">代理</button>
   <button class="chip" data-cat="產品">產品</button>
+  <button class="chip" data-cat="遊戲">遊戲</button>
 </nav>
 <div id="feed">
 {% for post in all %}

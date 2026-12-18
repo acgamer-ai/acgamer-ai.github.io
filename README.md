@@ -12,6 +12,7 @@
 | `_video/` | 影像影片 | 圖像、影片、音樂生成 |
 | `_agents/` | 代理 | AI 代理、自動化工具 |
 | `_products/` | 產品 | 其他重要產品更新 |
+| `_games/` | 遊戲 | 遊戲重大新聞：大作發表／上市、平台與產業大事 |
 
 其他檔案（`index.html`、`_layouts/`、`_includes/`、`assets/`、`_config.yml`）是網站外觀與設定，不用動。
 
